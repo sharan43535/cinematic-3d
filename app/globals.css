@@ -55,13 +55,10 @@
     overflow-x: hidden;
   }
   @media (pointer: fine) {
-    body {
-      cursor: none;
-    }
     a,
     button,
     [role='button'] {
-      cursor: none;
+      cursor: pointer;
     }
   }
 }
