@@ -13,12 +13,14 @@ export function CharReveal({
   delay = 0,
   stagger = 0.035,
   once = true,
+  viewport = true,
 }: {
   text: string
   className?: string
   delay?: number
   stagger?: number
   once?: boolean
+  viewport?: boolean
 }) {
   const chars = Array.from(text)
   return (
@@ -33,8 +35,14 @@ export function CharReveal({
           <motion.span
             className="inline-block will-change-transform"
             initial={{ y: '110%', rotateX: -80, opacity: 0 }}
-            whileInView={{ y: 0, rotateX: 0, opacity: 1 }}
-            viewport={{ once, margin: '-60px' }}
+            {...(viewport
+              ? {
+                  whileInView: { y: 0, rotateX: 0, opacity: 1 },
+                  viewport: { once, margin: '-60px' },
+                }
+              : {
+                  animate: { y: 0, rotateX: 0, opacity: 1 },
+                })}
             transition={{ duration: 0.8, ease: EASE, delay: delay + i * stagger }}
           >
             {char === ' ' ? '\u00A0' : char}

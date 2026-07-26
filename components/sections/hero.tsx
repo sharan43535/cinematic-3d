@@ -81,9 +81,9 @@ export function Hero() {
           </motion.div>
 
           <h1 className="text-6xl font-semibold leading-[0.95] tracking-tight text-balance sm:text-7xl xl:text-8xl">
-            <CharReveal text="IMAGINE" delay={0.55} stagger={0.05} />{' '}
+            <CharReveal text="IMAGINE" delay={0.55} stagger={0.05} viewport={false} />{' '}
             <span className="gradient-text text-glow">
-              <CharReveal text="X" delay={1} stagger={0.05} />
+              <CharReveal text="X" delay={1} stagger={0.05} viewport={false} />
             </span>
           </h1>
 
