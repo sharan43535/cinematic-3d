@@ -13,7 +13,7 @@ import { About } from '@/components/sections/about'
 import { Statistics } from '@/components/sections/statistics'
 import { Details } from '@/components/sections/details'
 import { Registration } from '@/components/sections/registration'
-import { Domains } from '@/components/sections/domains'
+import { Faq } from '@/components/sections/domains'
 import { Coordinators } from '@/components/sections/coordinators'
 import { Footer } from '@/components/sections/footer'
 
@@ -73,7 +73,7 @@ export default function Page() {
         <Statistics />
         <Details />
         <Registration />
-        <Domains />
+        <Faq />
         <Coordinators />
         <Footer />
       </main>

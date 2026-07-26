@@ -4,7 +4,7 @@ import { motion } from 'motion/react'
 import { ArrowRight, FileDown } from 'lucide-react'
 import { staggerContainer, staggerItem } from '@/components/reveal'
 import { SectionHeader } from '@/components/section-header'
-import { scrollToSection } from '@/components/smooth-scroll'
+
 import { PRIZES, REGISTRATION } from '@/lib/site-data'
 
 export function Registration() {
@@ -77,19 +77,22 @@ export function Registration() {
         </motion.div>
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-          <motion.button
+          <motion.a
+            href="https://docs.google.com/forms/d/e/1FAIpQLScaOe6OQ4MqFhjX3qqzBc-zvo-ED92wAQ7DkKUQqAftpei_fQ/viewform?usp=publish-editor"
+            target="_blank"
+            rel="noopener noreferrer"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            onClick={() => scrollToSection('registration')}
             className="group flex items-center gap-2 rounded-full bg-foreground px-7 py-3.5 text-sm font-medium text-background transition-transform hover:scale-[1.03] active:scale-95"
           >
             Register Your Team
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-          </motion.button>
+          </motion.a>
           <motion.a
-            href="#"
+            href="/downloads/IDEATHON%20PPT.pptx"
+            download
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

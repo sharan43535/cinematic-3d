@@ -19,7 +19,7 @@ export const NAV_ITEMS = [
   { id: 'statistics', label: 'Prizes' },
   { id: 'details', label: 'Details' },
   { id: 'registration', label: 'Registration' },
-  { id: 'domains', label: 'Domains' },
+  { id: 'faq', label: 'FAQ' },
   { id: 'coordinators', label: 'Coordinators' },
 ]
 
