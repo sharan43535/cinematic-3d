@@ -91,7 +91,7 @@ export function Registration() {
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
           </motion.a>
           <motion.a
-            href="/downloads/IDEATHON%20PPT.pptx"
+            href="/downloads/IDEATHON%20PPT%20UPDATED.pptx"
             download
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
