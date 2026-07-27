@@ -65,6 +65,14 @@ export function Hero() {
       <div className="relative z-10 mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 px-5 lg:grid-cols-2 lg:gap-4">
         {/* Left */}
         <div data-hero-content className="flex flex-col items-start gap-6">
+          <motion.p
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, ease: EASE, delay: 0.4 }}
+            className="mb-1 whitespace-nowrap text-sm font-semibold uppercase tracking-[0.15em] text-white text-glow sm:text-base"
+          >
+            DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND DATA SCIENCE
+          </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}

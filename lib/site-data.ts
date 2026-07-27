@@ -63,7 +63,7 @@ export const REGISTRATION = [
 
 export const COORDINATORS = [
   { name: 'Vignesh N', role: 'Student Coordinator', phone: '+91 79049 48904' },
-  { name: 'Srijan Santhosh', role: 'Student Coordinator', phone: '+91 87541 86474' },
+  { name: 'Srijan Santhosh K', role: 'Student Coordinator', phone: '+91 87541 86474' },
   { name: 'Sujitha M', role: 'Student Coordinator', phone: '+91 90926 83141' },
 ]
 
