@@ -116,14 +116,14 @@ export function Details() {
                 style={{ opacity: outlineOpacity }}
                 className="text-outline whitespace-nowrap text-[22vw] font-bold tracking-tighter lg:text-[11rem]"
               >
-                AUG 12
+                AUG 19
               </motion.p>
               {/* Filled glow layer */}
               <motion.p
                 style={{ opacity: fillOpacity }}
                 className="gradient-text text-glow absolute inset-0 whitespace-nowrap text-[22vw] font-bold tracking-tighter lg:text-[11rem]"
               >
-                AUG 12
+                AUG 19
               </motion.p>
             </motion.div>
 

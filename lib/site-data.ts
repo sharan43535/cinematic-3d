@@ -4,7 +4,7 @@ export const EVENT = {
   description:
     'A premium Ideathon where interdisciplinary teams turn bold ideas into reality — guided by mentors and driven by a shared vision of tomorrow.',
   // Countdown target — 60 days from now, fixed at build-ish time.
-  date: 'August 12, 2026',
+  date: 'August 19, 2026',
   time: '10:00 AM IST',
   venue: 'SRM TRP Engineering College',
   duration: 'Single Day',
