@@ -9,7 +9,7 @@ export const EVENT = {
   venue: 'SRM TRP Engineering College',
   duration: 'Single Day',
   teamSize: '2–4 Members',
-  registrationStatus: 'Open Now',
+  registrationStatus: 'Closed',
   entryFee: 'Free — ₹100 only if shortlisted',
 }
 

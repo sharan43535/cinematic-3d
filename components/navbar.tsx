@@ -91,9 +91,9 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <button
             onClick={() => handleNav('registration')}
-            className="hidden rounded-full bg-foreground px-4 py-1.5 text-sm font-medium text-background transition-transform hover:scale-[1.03] active:scale-95 sm:block"
+            className="hidden rounded-full border border-border px-4 py-1.5 text-sm font-medium text-muted-foreground sm:block"
           >
-            Register Now
+            Registration Closed
           </button>
           <button
             aria-label="Toggle menu"
@@ -126,9 +126,9 @@ export function Navbar() {
           ))}
           <button
             onClick={() => handleNav('registration')}
-            className="mt-1 rounded-xl bg-foreground px-4 py-2.5 text-sm font-medium text-background"
+            className="mt-1 rounded-xl border border-border px-4 py-2.5 text-sm font-medium text-muted-foreground"
           >
-            Register Now
+            Registration Closed
           </button>
         </motion.div>
       )}

@@ -2,7 +2,7 @@
 
 import { useRef } from 'react'
 import { motion, useMotionValue, useSpring, useTransform } from 'motion/react'
-import { ArrowRight, ChevronDown } from 'lucide-react'
+import { ChevronDown } from 'lucide-react'
 import { Countdown } from '@/components/countdown'
 import { Magnetic } from '@/components/experience/magnetic'
 import { SplineScene } from '@/components/spline-scene'
@@ -80,11 +80,10 @@ export function Hero() {
             className="glass flex items-center gap-2 rounded-full px-3.5 py-1.5"
           >
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-muted-foreground" />
             </span>
             <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              Registration Open
+              Registration Closed
             </span>
           </motion.div>
 
@@ -124,10 +123,9 @@ export function Hero() {
             <Magnetic>
               <button
                 onClick={() => scrollToSection('registration')}
-                className="group flex items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-shadow hover:shadow-[0_0_32px_-6px_oklch(0.85_0.13_195/60%)] active:scale-95"
+                className="flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium text-muted-foreground"
               >
-                Register Now
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                Registration Closed
               </button>
             </Magnetic>
             <Magnetic>
